@@ -1,0 +1,27 @@
+{
+ "videos": 30444,
+ "videos_with_ads": 4302,
+ "pages_analyzed": 33277,
+ "pages_with_ads": 4360,
+ "whole_suspect_pages": 243,
+ "segments": 5104,
+ "multi_page_videos": 622,
+ "pages_by_channel": {
+  "watch": 23691,
+  "hot": 5971,
+  "web": 2369,
+  "backfill": 865,
+  "comment": 320,
+  "subscription": 56,
+  "message": 4,
+  "admin": 1
+ },
+ "excluded_bvids": 0,
+ "excluded_bvids_not_in_dataset": 0,
+ "detected_at_min": "2026-06-25 11:42:10",
+ "detected_at_max": "2026-11-30 10:21:46",
+ "audit": {
+  "rows": 33277,
+  "digit_run_hits": 38
+ }
+}
